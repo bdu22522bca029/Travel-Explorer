@@ -1,2 +1,2 @@
-# Travel-Explorer
-Full stack Travel Booking Web Application
+# AI BASED STUDENT PERFORMANCE PREDICTION.
+Full stack PROJECT.
